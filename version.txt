@@ -9,4 +9,5 @@ https://raw.githubusercontent.com/ranashahza/chincon-tool/main/CHINCON_v3.2.exe
 - SAIC MG / MG ZS
 - BAIC BJ40
 - HAVAL JOLION
+- HAVAL H6
 - Internet connection required
