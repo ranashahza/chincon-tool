@@ -1,6 +1,12 @@
-29
-https://raw.githubusercontent.com/ranashahza/chincon-tool/main/CHINCON_v2.9.exe
-34a4e661b32b09ba20869a86377a1ed7
-- CHINCON v2.9 Chinese Car DTC Off Solution
-- Changan Alsvin, Changan Oshan, DFSK Glory, MG HS, SAIC MG / MG ZS, BAIC BJ40
+32
+https://raw.githubusercontent.com/ranashahza/chincon-tool/main/CHINCON_v3.2.exe
+452d10393f74bb5c5ee8ed1e7d4af1d8
+- CHINCON v3.2 Chinese Car DTC Off Solution
+- CHANGAN ALSVIN
+- CHANGAN OSHAN
+- DFSK GLORY
+- MG HS
+- SAIC MG / MG ZS
+- BAIC BJ40
+- HAVAL JOLION
 - Internet connection required
