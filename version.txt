@@ -1,7 +1,8 @@
-32
-https://raw.githubusercontent.com/ranashahza/chincon-tool/main/CHINCON_v3.2.exe
-452d10393f74bb5c5ee8ed1e7d4af1d8
-- CHINCON v3.2 Chinese Car DTC Off Solution
+34
+https://raw.githubusercontent.com/ranashahza/chincon-tool/main/CHINCON_v3.4.exe
+6a9544f236cfcb54f7f5492f284c27df
+- CHINCON v3.4 Chinese Car DTC Off Solution
+- NEW HARDWARE ID: Windows dobara karne par bhi wohi key chalegi
 - CHANGAN ALSVIN
 - CHANGAN OSHAN
 - DFSK GLORY
